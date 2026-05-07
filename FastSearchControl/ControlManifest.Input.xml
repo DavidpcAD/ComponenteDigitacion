@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest>
+  <control namespace="Digitacion.Controls" constructor="FastSearchControl" version="0.0.47" display-name-key="DigitacionControl" description-key="Control de digitacion de materiales" control-type="standard">
+    <external-service-usage enabled="false" />
+    <data-set name="itemsDataset" display-name-key="Items Dataset" />
+    <data-set name="locationsDataset" display-name-key="Almacenes Dataset" />
+    <data-set name="jobTasksDataset" display-name-key="Tareas Dataset" />
+    <property name="placeholderMaterial" display-name-key="Placeholder Material" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="codeField" display-name-key="Campo Codigo Items" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="nameField" display-name-key="Campo Nombre Items" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="originPrefix" display-name-key="Prefijo Origen" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="clearRowsToken" display-name-key="Limpiar Filas Token" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="stockOrigenIn" display-name-key="Stock Origen" of-type="Decimal" usage="input" required="false" />
+    <property name="variantsCsv" display-name-key="Variantes CSV" of-type="Multiple" usage="input" required="false" />
+    <property name="itemsJson" display-name-key="Items JSON Output" of-type="Multiple" usage="output" required="false" />
+    <property name="postingDateOut" display-name-key="Posting Date Output" of-type="SingleLine.Text" usage="output" required="false" />
+    <property name="boletaNoOut" display-name-key="Boleta Number Output" of-type="SingleLine.Text" usage="output" required="false" />
+    <property name="documentNoOut" display-name-key="Document Number Output" of-type="SingleLine.Text" usage="output" required="false" />
+    <property name="selectedItemNoOut" display-name-key="Item No Seleccionado" of-type="SingleLine.Text" usage="output" required="false" />
+    <property name="selectedLocationCodeOut" display-name-key="Almacen Seleccionado" of-type="SingleLine.Text" usage="output" required="false" />
+    <property name="selectedVariantCodeOut" display-name-key="Variante Seleccionada" of-type="SingleLine.Text" usage="output" required="false" />
+    <property name="searchTermOut" display-name-key="Termino de Busqueda" of-type="SingleLine.Text" usage="output" required="false" />
+    <resources>
+      <code path="index.ts" order="1" />
+    </resources>
+  </control>
+</manifest>
