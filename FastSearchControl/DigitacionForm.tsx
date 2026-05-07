@@ -153,7 +153,7 @@ export const DigitacionForm: React.FC<IDigitacionFormProps> = ({
   );
 
   const filteredTasks = React.useMemo(
-    () => jobTasks.filter(t => t.jobNo === selDest),
+    () => jobTasks.filter(t => t.jobNo === selDest && String(t.taskNo).includes(".")),
     [jobTasks, selDest]
   );
 

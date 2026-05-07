@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest>
-  <control namespace="Digitacion.Controls" constructor="FastSearchControl" version="0.0.47" display-name-key="DigitacionControl" description-key="Control de digitacion de materiales" control-type="standard">
+  <control namespace="Digitacion.Controls" constructor="FastSearchControl" version="0.0.48" display-name-key="DigitacionControl" description-key="Control de digitacion de materiales" control-type="standard">
     <external-service-usage enabled="false" />
     <data-set name="itemsDataset" display-name-key="Items Dataset" />
     <data-set name="locationsDataset" display-name-key="Almacenes Dataset" />
